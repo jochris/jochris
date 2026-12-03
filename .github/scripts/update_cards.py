@@ -125,6 +125,16 @@ def main():
             f"https://github-stats-extended.vercel.app/api/pin/?username={USERNAME}&repo={repo}&theme=tokyonight",
             lambda r=repo: render_fallback_pin(r),
         )
+    save_svg(
+        "productive-time.svg",
+        f"https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username={USERNAME}&theme=tokyonight&utcOffset=7",
+        lambda: None,
+    )
+    save_svg(
+        "most-commit-language.svg",
+        f"https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username={USERNAME}&theme=tokyonight",
+        lambda: None,
+    )
 
 if __name__ == "__main__":
     main()

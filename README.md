@@ -55,7 +55,7 @@
     <img src="https://streak-stats.demolab.com/?user=jochris&theme=tokyonight&hide_border=true&cache_seconds=1800" width="48%" alt="Streak Stats" />
   </p>
   <p>
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=jochris&theme=tokyonight&utcOffset=7" width="48%" alt="Commit Productive Time" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=jochris&theme=tokyonight" width="48%" alt="Top Languages by Commit" />
+    <img src="./assets/productive-time.svg" width="48%" alt="Commit Productive Time" />
+    <img src="./assets/most-commit-language.svg" width="48%" alt="Top Languages by Commit" />
   </p>
 </div>
