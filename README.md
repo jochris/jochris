@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=BB9AF7&center=true&vCenter=true&width=550&height=50&lines=Hi%2C%20I%20am%20jochris%20%28Jonathan%29%20%F0%9F%91%8B%3BBackend%20Developer%3BCreator%20of%20JaWa%20Libraries%20and%20Gowa%20Bot%3BBuilding%20high-performance%20tools%20and%20services" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=BB9AF7&center=true&vCenter=true&width=550&height=50&lines=Hi%2C%20I%20am%20jochris%20%28Jonathan%29%20%F0%9F%91%8B%3BBackend%20Developer%3BBuilding%20JaWa%2C%20Gowa%2C%20and%20Goose%20WA%3BHigh-performance%20tools%20and%20services" alt="Typing Animation" />
 </div>
 
 <div align="center">
@@ -22,6 +22,8 @@
 <div align="center">
   <h3>⚡ Tech Arsenal & Skills</h3>
   <img src="https://skillicons.dev/icons?i=go,java,ts,js,py,bash,docker,linux,git,postgres,redis,postman" alt="Tech Stack" />
+  <br>
+  <img src="./assets/goose.svg" height="48" alt="Goose programming language" title="Goose" />
 </div>
 
 <br>
@@ -37,11 +39,16 @@
     </a>
   </p>
   <p>
-    <a href="https://github.com/jochris/LuneBot">
-      <img src="./assets/pin-LuneBot.svg" width="48%" alt="LuneBot" />
+    <a href="https://github.com/jochris/goose-wa">
+      <img src="./assets/pin-goose-wa.svg" width="48%" alt="Goose WA" />
     </a>
     <a href="https://github.com/jochris/Gorvix">
       <img src="./assets/pin-Gorvix.svg" width="48%" alt="Gorvix" />
+    </a>
+  </p>
+  <p align="center">
+    <a href="https://github.com/jochris/LuneBot">
+      <img src="./assets/pin-LuneBot.svg" width="48%" alt="LuneBot" />
     </a>
   </p>
 </div>

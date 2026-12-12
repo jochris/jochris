@@ -5,7 +5,7 @@ import urllib.error
 import urllib.request
 
 USERNAME = "jochris"
-REPOS = ["JaWa", "Gowa", "LuneBot", "Gorvix"]
+REPOS = ["JaWa", "Gowa", "goose-wa", "LuneBot", "Gorvix"]
 ASSETS_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "assets")
 
 LANG_COLORS = {
@@ -14,8 +14,11 @@ LANG_COLORS = {
     "JavaScript": "#f1e05a",
     "Python": "#3572A5",
     "Java": "#b07219",
+    "Goose": "#bb9af7",
     "Shell": "#89e051",
 }
+
+REPO_TITLES = {"goose-wa": "Goose WA"}
 
 def fetch_url(url, headers=None):
     req = urllib.request.Request(url, headers=headers or {"User-Agent": "Mozilla/5.0"})
@@ -66,7 +69,7 @@ def render_fallback_pin(repo_name):
     return (
         f'<svg width="400" height="120" viewBox="0 0 400 120" fill="none" xmlns="http://www.w3.org/2000/svg">'
         f'<rect x="0.5" y="0.5" rx="4.5" width="399" height="119" fill="#1a1b27" stroke="#e4e2e2" stroke-opacity="0.2"/>'
-        f'<text x="25" y="34" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="600" fill="#70a5fd">{html.escape(repo_name)}</text>'
+        f'<text x="25" y="34" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="600" fill="#70a5fd">{html.escape(REPO_TITLES.get(repo_name, repo_name))}</text>'
         f'<text x="25" y="60" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#a9b1d6">{html.escape(desc)}</text>'
         f'<circle cx="30" cy="94" r="5" fill="{color}"/>'
         f'<text x="41" y="98" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#a9b1d6">{html.escape(lang)}</text>'
