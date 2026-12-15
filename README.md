@@ -20,10 +20,15 @@
 <br>
 
 <div align="center">
-  <h3>⚡ Tech Arsenal & Skills</h3>
-  <img src="https://skillicons.dev/icons?i=go,java,ts,js,py,bash,docker,linux,git,postgres,redis,postman" alt="Tech Stack" />
+  <h3>⚡ Tech</h3>
+
+  <h4>Programming Languages</h4>
+  <img src="https://skillicons.dev/icons?i=go,java,kotlin,ts,js,py,bash" alt="Programming Languages" />
   <br>
   <img src="./assets/goose.svg" height="48" alt="Goose programming language" title="Goose" />
+
+  <h4>Tools & Platforms</h4>
+  <img src="https://skillicons.dev/icons?i=docker,linux,git,postgres,redis,postman" alt="Tools and Platforms" />
 </div>
 
 <br>
@@ -63,6 +68,18 @@
   </p>
   <p>
     <img src="./assets/productive-time.svg" width="48%" alt="Commit Productive Time" />
-    <img src="./assets/most-commit-language.svg" width="48%" alt="Top Languages by Commit" />
   </p>
+
+  <h4>Top Language Usage</h4>
+  <p><i>Based on the primary language of 17 repositories with a detected language.</i></p>
+
+  | Language | Repositories | Usage |
+  | --- | ---: | ---: |
+  | TypeScript | 7 | 41.2% |
+  | JavaScript | 3 | 17.6% |
+  | Java | 2 | 11.8% |
+  | Go | 2 | 11.8% |
+  | Goose | 1 | 5.9% |
+  | Kotlin | 1 | 5.9% |
+  | Python | 1 | 5.9% |
 </div>
