@@ -23,12 +23,26 @@
   <h3>⚡ Tech</h3>
 
   <h4>Programming Languages</h4>
-  <img src="https://skillicons.dev/icons?i=go,java,kotlin,ts,js,py,bash" alt="Programming Languages" />
-  <br>
-  <img src="./assets/goose.svg" height="48" alt="Goose programming language" title="Goose" />
+  <p>
+    <img src="https://skillicons.dev/icons?i=go" height="48" alt="Go" title="Go" />
+    <img src="https://skillicons.dev/icons?i=java" height="48" alt="Java" title="Java" />
+    <img src="https://skillicons.dev/icons?i=kotlin" height="48" alt="Kotlin" title="Kotlin" />
+    <img src="https://skillicons.dev/icons?i=ts" height="48" alt="TypeScript" title="TypeScript" />
+    <img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript" title="JavaScript" />
+    <img src="https://skillicons.dev/icons?i=py" height="48" alt="Python" title="Python" />
+    <img src="https://skillicons.dev/icons?i=bash" height="48" alt="Bash" title="Bash" />
+    <img src="./assets/goose.svg" height="48" alt="Goose" title="Goose" />
+  </p>
 
   <h4>Tools & Platforms</h4>
-  <img src="https://skillicons.dev/icons?i=docker,linux,git,postgres,redis,postman" alt="Tools and Platforms" />
+  <p>
+    <img src="https://skillicons.dev/icons?i=docker" height="48" alt="Docker" title="Docker" />
+    <img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux" title="Linux" />
+    <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" title="Git" />
+    <img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL" title="PostgreSQL" />
+    <img src="https://skillicons.dev/icons?i=redis" height="48" alt="Redis" title="Redis" />
+    <img src="https://skillicons.dev/icons?i=postman" height="48" alt="Postman" title="Postman" />
+  </p>
 </div>
 
 <br>
@@ -68,18 +82,17 @@
   </p>
   <p>
     <img src="./assets/productive-time.svg" width="48%" alt="Commit Productive Time" />
+    <img src="./assets/most-commit-language.svg" width="48%" alt="Top Languages by Commit" />
   </p>
 
   <h4>Top Language Usage</h4>
-  <p><i>Based on the primary language of 17 repositories with a detected language.</i></p>
-
-  | Language | Repositories | Usage |
-  | --- | ---: | ---: |
-  | TypeScript | 7 | 41.2% |
-  | JavaScript | 3 | 17.6% |
-  | Java | 2 | 11.8% |
-  | Go | 2 | 11.8% |
-  | Goose | 1 | 5.9% |
-  | Kotlin | 1 | 5.9% |
-  | Python | 1 | 5.9% |
+  <p>
+    <img src="https://img.shields.io/badge/TypeScript-41.2%25-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=1a1b26" alt="TypeScript 41.2%" />
+    <img src="https://img.shields.io/badge/JavaScript-17.6%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=1a1b26" alt="JavaScript 17.6%" />
+    <img src="https://img.shields.io/badge/Java-11.8%25-ED8B00?style=flat-square&logo=openjdk&logoColor=white&labelColor=1a1b26" alt="Java 11.8%" />
+    <img src="https://img.shields.io/badge/Go-11.8%25-00ADD8?style=flat-square&logo=go&logoColor=white&labelColor=1a1b26" alt="Go 11.8%" />
+    <img src="https://img.shields.io/badge/Goose-5.9%25-bb9af7?style=flat-square&labelColor=1a1b26" alt="Goose 5.9%" />
+    <img src="https://img.shields.io/badge/Kotlin-5.9%25-7F52FF?style=flat-square&logo=kotlin&logoColor=white&labelColor=1a1b26" alt="Kotlin 5.9%" />
+    <img src="https://img.shields.io/badge/Python-5.9%25-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=1a1b26" alt="Python 5.9%" />
+  </p>
 </div>
