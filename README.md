@@ -51,26 +51,26 @@
   <h3>🚀 Featured Public Projects</h3>
   <p>
     <a href="https://github.com/jochris/JaWa">
-      <img src="./assets/pin-JaWa.svg" width="48%" alt="JaWa" />
+      <img src="./assets/pin-JaWa.svg?v=3" width="48%" alt="JaWa" />
     </a>
     <a href="https://github.com/jochris/Gorvix">
-      <img src="./assets/pin-Gorvix.svg" width="48%" alt="Gorvix" />
+      <img src="./assets/pin-Gorvix.svg?v=3" width="48%" alt="Gorvix" />
     </a>
   </p>
   <p>
     <a href="https://github.com/jochris/LunBooster">
-      <img src="./assets/pin-LunBooster.svg?v=2" width="48%" alt="LunBooster" />
+      <img src="./assets/pin-LunBooster.svg?v=3" width="48%" alt="LunBooster" />
     </a>
     <a href="https://github.com/jochris/Gowa">
-      <img src="./assets/pin-Gowa.svg" width="48%" alt="Gowa" />
+      <img src="./assets/pin-Gowa.svg?v=3" width="48%" alt="Gowa" />
     </a>
   </p>
   <p>
     <a href="https://github.com/jochris/GooseGram">
-      <img src="./assets/pin-GooseGram.svg?v=2" width="48%" alt="GooseGram" />
+      <img src="./assets/pin-GooseGram.svg?v=3" width="48%" alt="GooseGram" />
     </a>
     <a href="https://github.com/jochris/goose-wa">
-      <img src="./assets/pin-goose-wa.svg" width="48%" alt="Goose WA" />
+      <img src="./assets/pin-goose-wa.svg?v=3" width="48%" alt="Goose WA" />
     </a>
   </p>
 </div>
