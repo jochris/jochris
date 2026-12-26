@@ -1,9 +1,10 @@
 <svg width="400" height="120" viewBox="0 0 400 120" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect x="0.5" y="0.5" rx="4.5" width="399" height="119" fill="#1a1b26"/>
-<text x="25" y="38" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="600" fill="#70a5fd">Gorvix</text>
-<text x="25" y="64" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#38bdae">Lightweight server management panel in one app, no separate daemon. Ru</text>
-<circle cx="30" cy="92" r="5" fill="#00add8"/>
-<text x="42" y="97" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#38bdae">Go</text>
-<text x="140" y="97" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#38bdae">★ 6</text>
-<text x="200" y="97" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#38bdae">⑂ 0</text>
+<g transform="translate(25,25)"><path fill="#bf91f3" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v13.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 12.5Zm10.5-1h-8v2h8Zm0-3h-8v2h8Zm0-3h-8v2h8Z"/></g>
+<text x="48" y="38" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="600" fill="#70a5fd">Gorvix</text>
+<text x="25" y="62" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13" fill="#38bdae"><tspan x="25" dy="0">Lightweight server management panel in one app, no</tspan><tspan x="25" dy="18">separate daemon. Run bots, apps, websites, and game</tspan></text>
+<circle cx="30" cy="103" r="5" fill="#00add8"/>
+<text x="42" y="108" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#38bdae">Go</text>
+<text x="130" y="108" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#38bdae">★ 6</text>
+<text x="185" y="108" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" fill="#38bdae">⑂ 0</text>
 </svg>
