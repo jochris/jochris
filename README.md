@@ -61,7 +61,7 @@
   <h4>Top Language Usage</h4>
   <p>
     <img src="https://skillicons.dev/icons?i=java" height="20" alt="Java" /> <img src="https://img.shields.io/badge/Java-26.2%25-b07219?style=flat-square&labelColor=1a1b26" alt="Java 26.2%" />
-    <img src="https://img.shields.io/badge/Goose-23.8%25-40E0D0?style=flat-square&labelColor=1a1b26" alt="Goose 23.8%" />
+    <img src="./assets/goose-logo.png" height="20" alt="Goose" /> <img src="https://img.shields.io/badge/Goose-23.8%25-40E0D0?style=flat-square&labelColor=1a1b26" alt="Goose 23.8%" />
     <img src="https://img.shields.io/badge/Go-17.8%25-00ADD8?style=flat-square&logo=go&logoColor=00ADD8&labelColor=1a1b26" alt="Go 17.8%" />
     <img src="https://img.shields.io/badge/Kotlin-15.7%25-A97BFF?style=flat-square&logo=kotlin&logoColor=A97BFF&labelColor=1a1b26" alt="Kotlin 15.7%" />
     <img src="https://img.shields.io/badge/JavaScript-7.8%25-f1e05a?style=flat-square&logo=javascript&logoColor=f1e05a&labelColor=1a1b26" alt="JavaScript 7.8%" />
