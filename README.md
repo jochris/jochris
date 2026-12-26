@@ -59,7 +59,7 @@
   </p>
   <p>
     <a href="https://github.com/jochris/LunBooster">
-      <img src="./assets/pin-LunBooster.svg" width="48%" alt="LunBooster" />
+      <img src="./assets/pin-LunBooster.svg?v=2" width="48%" alt="LunBooster" />
     </a>
     <a href="https://github.com/jochris/Gowa">
       <img src="./assets/pin-Gowa.svg" width="48%" alt="Gowa" />
@@ -67,7 +67,7 @@
   </p>
   <p>
     <a href="https://github.com/jochris/GooseGram">
-      <img src="./assets/pin-GooseGram.svg" width="48%" alt="GooseGram" />
+      <img src="./assets/pin-GooseGram.svg?v=2" width="48%" alt="GooseGram" />
     </a>
     <a href="https://github.com/jochris/goose-wa">
       <img src="./assets/pin-goose-wa.svg" width="48%" alt="Goose WA" />
